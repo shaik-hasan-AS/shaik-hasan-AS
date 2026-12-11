@@ -28,9 +28,11 @@ class ShaikHasan:
     def __init__(self):
         self.name        = "A S Shaik Hasan"
         self.location    = "Chennai, India 🇮🇳"
+        self.email       = "shaik.hasan.2006@gmail.com"
         self.education   = "B.Tech Electronics & Computer Engineering @ VIT Chennai (2028)"
         self.experience  = [
             "Software Engineering Intern @ Future Vineto AI Technologies",
+            "Summer Research Intern @ VIT Chennai",
             "Research Intern @ Centre for Nanoelectronics & VLSI Design (CNVD)",
         ]
         self.leadership  = [
@@ -190,16 +192,18 @@ A comprehensive statistical investigation of $PM_{2.5}$ dynamics across **29 maj
 
 ---
 
-## 🌐 Connect with Me
+## 📬 Contact Me
 
 <div align="center">
+
+Open to internships, research collaborations, and interesting engineering builds — feel free to reach out!
 
 <a href="https://linkedin.com/in/shaik-hasan-a-s" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-shaik--hasan--a--s-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="mailto:shaik.hasan.2006@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-shaik.hasan.2006%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-shaik.hasan.2006%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 &nbsp;
 <a href="https://github.com/shaik-hasan-AS" target="_blank">
